@@ -1,0 +1,155 @@
+import { plural } from "../plural";
+
+const p = plural("en");
+
+/**
+ * English — the source of truth for every message key.
+ * Other locales are typed as `Messages` (= typeof en), so TypeScript reports
+ * any missing or extra key. Functions receive already-formatted values.
+ */
+export const en = {
+  app: {
+    name: "Creator Tracker",
+    tagline: "Content planner",
+  },
+  nav: {
+    list: "Content",
+    calendar: "Calendar",
+    folders: "Recordings",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    language: "Language",
+  },
+  backup: {
+    export: "Back up",
+    exportTitle: "Download a backup (JSON)",
+    import: "Restore",
+    importTitle: "Restore from a backup file",
+    confirm: (n: number) =>
+      `${p(n, { one: "# item", other: "# items" })} will be imported and will replace the current list. Continue?`,
+    confirmButton: "Import",
+    readError: "Couldn't read the file. Please choose a valid backup file.",
+  },
+  common: {
+    save: "Save",
+    add: "Add",
+    cancel: "Cancel",
+    delete: "Delete",
+    close: "Close",
+    untitled: "(untitled)",
+    noDate: "no date",
+  },
+  status: {
+    published: "PUBLISHED",
+    planned: "PLANNED",
+    to_film: "NOT FILMED",
+    to_edit: "TO EDIT",
+    to_upload: "TO UPLOAD",
+    no_thumbnail: "NO THUMBNAIL",
+    no_subtitles: "NO SUBTITLES",
+  },
+  type: {
+    Video: "Video",
+    Shorts: "Shorts",
+  },
+  social: {
+    posted: "Posted",
+    "not-posted": "Not posted",
+    scheduled: "Scheduled",
+    none: "—",
+  },
+  stage: {
+    shootDate: "Shoot",
+    editDate: "Edit",
+    date: "Publish",
+  },
+  calMode: {
+    publish: { label: "Publish", hint: "Publish dates only" },
+    production: { label: "Production", hint: "Shoot and edit dates only" },
+    all: { label: "All", hint: "Shoot, edit and publish dates" },
+  },
+  fields: {
+    date: "Date",
+    publishDate: "Publish date",
+    type: "Type",
+    name: "Title",
+    namePlaceholder: "Video title...",
+    status: "Status",
+    productionDates: "Production dates",
+  },
+  modal: {
+    editTitle: "Edit content",
+    createTitle: "Add new content",
+  },
+  confirmDelete: (name: string) =>
+    name ? `Delete “${name}”? This can't be undone.` : "Delete this item? This can't be undone.",
+  list: {
+    search: "Search by title...",
+    allTypes: "All types",
+    allStatuses: "All statuses",
+    count: (n: number) => p(n, { one: "# item", other: "# items" }),
+    weekShort: "W",
+    weekOfYear: "Week of the year",
+    week: (n: number, range: string) => `Week ${n} · ${range}`,
+    newRow: "New content",
+    newRowPlaceholder: "+ Type a new title and press Enter...",
+    dateTitle: (date: string) => `${date} — click to change`,
+    dateAdd: "Click to add a date",
+    dateChange: "Click to change the date",
+    socialTitle: (platform: string, state: string) => `${platform}: ${state} — click to change`,
+    folderLinked: (name: string) => `Folder: ${name}`,
+    chooseFolder: "Choose folder",
+    empty: "No results. You can add content from the top row.",
+    emptyShort: "No results.",
+    addNew: "Add new content",
+    hintDesktop: "Click any cell to edit it in place. Use the top row to add new content.",
+    hintMobile: "Tap a card to edit it.",
+    synced: "☁ Your data is synced across all your devices.",
+    local: "Data is stored in this browser (this device only).",
+  },
+  details: {
+    label: "Details",
+    title: "Show shoot and edit dates",
+  },
+  calendar: {
+    today: "Today",
+    week: "Week",
+    month: "Month",
+    year: "Year",
+    modeGroup: "Dates to show",
+    done: "(done)",
+    cellTitle: "Click to add content on this day",
+    more: (n: number) => `+${n} more`,
+    moreTitle: "Open in week view",
+    hint: "Click a day to add content and a card to edit it. Drag a card (long-press on phones) onto another day to change its date.",
+  },
+  folder: {
+    choose: "Choose folder",
+    chooseAnother: "Choose another folder",
+    back: "Back",
+    upTitle: "Parent folder (mouse back button / Backspace)",
+    itemCount: (n: number) => p(n, { one: "# item", other: "# items" }),
+    linkedTo: (name: string) => `Linked to: ${name}`,
+    empty: "This folder is empty.",
+    loading: "Loading...",
+    unsupportedNamed: (name: string) => `Folder: ${name}. Use Chrome or Edge to see its contents.`,
+    unsupported: "Use Chrome or Edge to choose a folder.",
+    notLinkedHere: (name: string) => `The “${name}” folder isn't linked on this device. Choose it again here to see it.`,
+    needPermission: (name: string) => `The browser needs read permission to show the “${name}” folder.`,
+    error: "Couldn't open the folder. It may have been moved, deleted or had its permission revoked — you can choose it again.",
+    unlink: "Unlink",
+    allow: "Allow",
+    videoEmpty: "No folder has been chosen for this content yet.",
+  },
+  recordings: {
+    intro: "Browse the folder where you keep your recordings. Subfolders linked to a video are shown in blue.",
+    empty: "Choose the folder where you keep your recordings. You only need to do this once on each device.",
+  },
+  login: {
+    subtitle: "Enter your password to continue",
+    placeholder: "Password",
+    error: "Wrong password. Please try again.",
+    submitting: "Signing in...",
+    submit: "Sign in",
+  },
+};

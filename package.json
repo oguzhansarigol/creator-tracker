@@ -1,0 +1,25 @@
+{
+  "name": "creator-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plan, track and schedule your videos and Shorts — a multilingual, offline-first content calendar for creators.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.38.0",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "redis": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
