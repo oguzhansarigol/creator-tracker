@@ -49,8 +49,8 @@ export const en = {
     no_subtitles: "NO SUBTITLES",
   },
   type: {
-    Video: "Video",
-    Shorts: "Shorts",
+    Video: "Horizontal",
+    Shorts: "Vertical",
   },
   social: {
     posted: "Posted",

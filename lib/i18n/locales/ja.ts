@@ -41,8 +41,8 @@ export const ja: Messages = {
     no_subtitles: "字幕なし",
   },
   type: {
-    Video: "動画",
-    Shorts: "ショート",
+    Video: "横型",
+    Shorts: "縦型",
   },
   social: {
     posted: "投稿済み",

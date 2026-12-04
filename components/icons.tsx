@@ -87,16 +87,20 @@ export const GlobeIcon = (p: SVGProps<SVGSVGElement>) => (
     <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
   </svg>
 );
-/** app logo: play button on a Video-blue → Shorts-pink tile (same artwork as app/icon.svg) */
-export const LogoIcon = ({ id, ...p }: SVGProps<SVGSVGElement> & { id: string }) => (
+/**
+ * app logo: a calendar page whose entries are a horizontal (blue) and a vertical (pink) frame,
+ * under a header split into the same two colours (same artwork as app/icon.svg)
+ */
+export const LogoIcon = (p: SVGProps<SVGSVGElement>) => (
   <svg width={28} height={28} viewBox="0 0 32 32" aria-hidden="true" {...p}>
-    <defs>
-      <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stopColor="#00b0f0" />
-        <stop offset="1" stopColor="#ff6fa5" />
-      </linearGradient>
-    </defs>
-    <rect width="32" height="32" rx="8" fill={`url(#${id})`} />
-    <path d="M12.5 10.3v11.4a.9.9 0 0 0 1.37.77l9.1-5.7a.9.9 0 0 0 0-1.54l-9.1-5.7a.9.9 0 0 0-1.37.77Z" fill="#fff" />
+    <rect width="32" height="32" rx="8" fill="#2c2c30" />
+    <path d="M0 8a8 8 0 0 1 8-8h8v10H0Z" fill="#00b0f0" />
+    <path d="M16 0h8a8 8 0 0 1 8 8v2H16Z" fill="#ff6fa5" />
+    <rect x="8.6" y="-1" width="2.8" height="6" rx="1.4" fill="#2c2c30" />
+    <rect x="20.6" y="-1" width="2.8" height="6" rx="1.4" fill="#2c2c30" />
+    <rect x="4" y="14" width="15" height="8.5" rx="2" fill="#00b0f0" />
+    <rect x="20.5" y="14" width="7.5" height="14" rx="2" fill="#ff6fa5" />
+    <rect x="4" y="24.5" width="6.75" height="3.5" rx="1.5" fill="#4a4a52" />
+    <rect x="12.25" y="24.5" width="6.75" height="3.5" rx="1.5" fill="#4a4a52" />
   </svg>
 );

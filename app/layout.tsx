@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Creator Tracker",
-  description: "Plan, track and schedule your videos and Shorts — a multilingual content calendar for creators.",
+  description: "Plan, track and schedule your horizontal and vertical videos — a multilingual content calendar for creators.",
 };
 
 export const viewport: Viewport = {

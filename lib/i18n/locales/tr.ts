@@ -41,8 +41,8 @@ export const tr: Messages = {
     no_subtitles: "ALTYAZI EKSİK",
   },
   type: {
-    Video: "Video",
-    Shorts: "Shorts",
+    Video: "Yatay",
+    Shorts: "Dikey",
   },
   social: {
     posted: "Yüklendi",

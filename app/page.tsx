@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Video } from "@/lib/types";
 import { loadVideos, saveVideos, newId, exportJSON, importJSON, fetchServer, pushServer } from "@/lib/storage";
 import { deleteFolderHandle } from "@/lib/folderStorage";
@@ -34,7 +34,6 @@ const CAL_MODE_KEY = "creatorTracker.calMode";
 
 export default function Page() {
   const { t } = useI18n();
-  const logoId = useId();
   const [videos, setVideos] = useState<Video[]>([]);
   const [ready, setReady] = useState(false);
   const [tab, setTab] = useState<Tab>("list");
@@ -240,7 +239,7 @@ export default function Page() {
           <MenuIcon width={20} height={20} />
         </button>
         <div className="mobile-brand">
-          <LogoIcon id={`${logoId}-m`} width={22} height={22} />
+          <LogoIcon width={22} height={22} />
           {t.app.name}
         </div>
       </div>
@@ -249,7 +248,7 @@ export default function Page() {
 
       <aside className={`sidebar ${navOpen ? "open" : ""}`}>
         <div className="sidebar-brand">
-          <LogoIcon id={logoId} width={30} height={30} />
+          <LogoIcon width={30} height={30} />
           <div className="sidebar-brand-text">
             <span className="sidebar-title">{t.app.name}</span>
             <span className="sidebar-sub">{t.app.tagline}</span>

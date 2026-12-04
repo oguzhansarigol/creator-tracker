@@ -48,8 +48,8 @@ export const de: Messages = {
     no_subtitles: "KEINE UNTERTITEL",
   },
   type: {
-    Video: "Video",
-    Shorts: "Shorts",
+    Video: "Horizontal",
+    Shorts: "Vertikal",
   },
   social: {
     posted: "Gepostet",

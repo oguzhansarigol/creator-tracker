@@ -1,3 +1,7 @@
+/**
+ * Stored ids, kept as they are so saved data and backups still load.
+ * The UI shows them as "Horizontal" / "Vertical" (type.* in the locales).
+ */
 export type VideoType = "Video" | "Shorts";
 
 export type SocialState = "posted" | "not-posted" | "scheduled" | "none";

@@ -45,8 +45,8 @@ export const pt: Messages = {
     no_subtitles: "SEM LEGENDAS",
   },
   type: {
-    Video: "Vídeo",
-    Shorts: "Shorts",
+    Video: "Horizontal",
+    Shorts: "Vertical",
   },
   social: {
     posted: "Publicado",

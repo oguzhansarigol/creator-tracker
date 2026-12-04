@@ -41,8 +41,8 @@ export const ko: Messages = {
     no_subtitles: "자막 없음",
   },
   type: {
-    Video: "동영상",
-    Shorts: "Shorts",
+    Video: "가로형",
+    Shorts: "세로형",
   },
   social: {
     posted: "게시됨",

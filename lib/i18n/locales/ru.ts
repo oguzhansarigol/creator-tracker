@@ -50,8 +50,8 @@ export const ru: Messages = {
     no_subtitles: "НЕТ СУБТИТРОВ",
   },
   type: {
-    Video: "Видео",
-    Shorts: "Shorts",
+    Video: "Горизонталь",
+    Shorts: "Вертикаль",
   },
   social: {
     posted: "Опубликовано",

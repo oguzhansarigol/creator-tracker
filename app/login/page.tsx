@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { LogoIcon } from "@/components/icons";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
@@ -8,7 +8,6 @@ import LanguageSwitcher from "@/components/LanguageSwitcher";
 /** Only reachable when SITE_PASSWORD is set (see proxy.ts) */
 export default function LoginPage() {
   const { t } = useI18n();
-  const logoId = useId();
   const [password, setPassword] = useState("");
   const [error, setError] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -38,7 +37,7 @@ export default function LoginPage() {
     <div className="login-wrap">
       <form className="login-card" onSubmit={submit}>
         <div className="login-brand">
-          <LogoIcon id={logoId} width={26} height={26} />
+          <LogoIcon width={26} height={26} />
           {t.app.name}
         </div>
         <p className="login-sub">{t.login.subtitle}</p>

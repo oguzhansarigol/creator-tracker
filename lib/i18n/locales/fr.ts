@@ -46,8 +46,8 @@ export const fr: Messages = {
     no_subtitles: "SANS SOUS-TITRES",
   },
   type: {
-    Video: "Vidéo",
-    Shorts: "Shorts",
+    Video: "Horizontal",
+    Shorts: "Vertical",
   },
   social: {
     posted: "Publié",
