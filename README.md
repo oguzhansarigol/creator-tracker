@@ -1,6 +1,6 @@
 # Creator Tracker
 
-Plan, track and schedule your horizontal and vertical videos in one place. Creator Tracker is a content calendar for YouTube, TikTok and Instagram creators. It works offline, it's available in 10 languages.
+**A free, open-source content calendar for YouTubers and short-form creators.** Plan, track and schedule your YouTube videos and your vertical Shorts, Reels and TikToks in one place, from the shoot and the edit to the publish date. There is no sign-up and no account, and your data stays in your browser. It is a simple alternative to a Notion content calendar template or a spreadsheet, and it is available in 10 languages.
 
 ![Calendar view](docs/calendar.png)
 
@@ -23,6 +23,43 @@ Plan, track and schedule your horizontal and vertical videos in one place. Creat
 |---|---|
 | ![List view](docs/list.png) | ![Mobile view](docs/mobile.png) |
 
+## Who is it for
+
+- **YouTubers who publish both long videos and Shorts** and want one calendar for both.
+- **Short-form creators** who post the same vertical video to YouTube Shorts, TikTok and Instagram Reels and want to see where it is already posted.
+- **Creators who plan their shoot and edit days**, not only the publish date.
+- **Anyone who does not want another account**, or to give a third-party tool access to their channel.
+
+## FAQ
+
+### Is Creator Tracker free?
+
+Yes. It is free and open source under the [MIT license](LICENSE). There is no paid plan and no account. You run your own copy, on your computer or on a host such as Vercel (see [Deploying](#deploying)).
+
+### Do I need to sign up or connect my YouTube account?
+
+No. There are no accounts, and the app never connects to YouTube, TikTok or Instagram. You add your videos yourself and mark where each one is posted.
+
+### Can it upload or auto-post my videos?
+
+No. Creator Tracker is for planning and tracking, not publishing. You publish with each platform's own tools, then update the status here.
+
+### Where is my data stored?
+
+In your browser's localStorage, on your own device. Nothing is sent to a server unless you turn on the optional sync. **Back up** downloads your data as a JSON file, and **Restore** loads it back.
+
+### Can I use it on my phone and my computer with the same data?
+
+Yes, with the optional [sync across devices](#sync-across-devices), which uses a free Upstash Redis database. Without sync, each browser keeps its own copy.
+
+### How is it different from a Notion content calendar or a spreadsheet?
+
+It is built for video production, so there is no template or formula to set up. Every item has a shoot, edit and publish date and a status such as *Not filmed*, *To edit*, *To upload* or *No thumbnail*. Vertical videos also have a TikTok and Instagram posting state. The calendar shows all of these dates, and you can drag a card to another day to reschedule it.
+
+### Does it work offline?
+
+Your data is stored on your device, so editing does not depend on a server. To open the app with no internet connection at all, run it on your own computer (see [Getting started](#getting-started)).
+
 ## Languages
 
 English · Türkçe · Español · Português · Deutsch · Français · Italiano · Русский · 日本語 · 한국어
@@ -36,7 +73,7 @@ To add a language or improve a translation, see [CONTRIBUTING.md](CONTRIBUTING.m
 Requirements: Node.js 20.9 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/creator-tracker.git
+git clone https://github.com/oguzhansarigol/creator-tracker.git
 cd creator-tracker
 npm install
 npm run dev
