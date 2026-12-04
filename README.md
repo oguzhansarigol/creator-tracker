@@ -1,6 +1,6 @@
 # Creator Tracker
 
-Plan, track and schedule your videos and Shorts in one place. Creator Tracker is a content calendar for YouTube, TikTok and Instagram creators. It works offline, it's available in 10 languages, and it has a dark theme inspired by VS Code.
+Plan, track and schedule your videos and Shorts in one place. Creator Tracker is a content calendar for YouTube, TikTok and Instagram creators. It works offline, it's available in 10 languages.
 
 ![Calendar view](docs/calendar.png)
 
